@@ -1,6 +1,7 @@
 def ft_plant_age():
-    val1 = int(input("Day 1 harvest: "))
-    val2 = int(input("Day 2 harvest: "))
-    val3 = int(input("Day 3 harvest: "))
-    print(f"Total harvest: {val1 + val2 + val3}")
+    val1 = int(input("Enter you plant age in days: "))
+    if val1 >  60:
+        print("Plant is ready to harvest!")
+    if val1 <= 60:
+        print("Plant needs more time to grow.")
 
